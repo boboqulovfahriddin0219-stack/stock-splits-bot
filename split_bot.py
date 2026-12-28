@@ -5,7 +5,10 @@ import requests
 TG_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 TG_CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 
-WATCHLIST = ["AAPL", "NVDA", "TSLA", "MSFT", "AMZN", "META", "GOOGL"]
+WATCHLIST = [
+    "AAPL", "NVDA", "TSLA", "MSFT", "AMZN", "META", "GOOGL",
+    "FFAI", "JEM", "SEGG", "DUO", "AIDX", "KTTA",
+]
 DAYS_AHEAD = int(os.environ.get("DAYS_AHEAD", "14"))
 
 HEADERS = {"User-Agent": "Mozilla/5.0"}
